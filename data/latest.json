@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T01:01:41.010932+00:00",
+  "last_updated": "2026-11-29T12:56:42.757817+00:00",
   "assets": {
     "oil": {
       "key": "oil",
@@ -7,15 +7,14 @@
       "category": "commodity",
       "unit": "USD/barrel",
       "note": null,
-      "price": 95.44,
-      "change_pct": 0.046836,
+      "price": 90.84,
+      "change_pct": null,
       "status": "fresh",
       "stale": false,
       "stale_since": null,
       "source": "yfinance",
-      "fetched_at": "2026-11-29T01:01:42.000654+00:00",
+      "fetched_at": "2026-11-29T12:56:43.536731+00:00",
       "sparkline": [
-        91.37,
         93.03,
         93.3,
         92.63,
@@ -44,6 +43,7 @@
         91.89,
         90.84,
         95.44,
+        95.44,
         95.44
       ]
     },
@@ -53,15 +53,14 @@
       "category": "commodity",
       "unit": "USD/troy oz",
       "note": null,
-      "price": 3639.6001,
-      "change_pct": 0.005303,
+      "price": 3668.5,
+      "change_pct": 0.013286,
       "status": "fresh",
       "stale": false,
       "stale_since": null,
       "source": "yfinance",
-      "fetched_at": "2026-11-29T01:01:42.259046+00:00",
+      "fetched_at": "2026-11-29T12:56:43.893536+00:00",
       "sparkline": [
-        3866.6001,
         3858.3,
         3856.0,
         3793.3999,
@@ -90,6 +89,7 @@
         3678.3,
         3668.5,
         3639.6001,
+        3639.6001,
         3639.6001
       ]
     },
@@ -99,15 +99,14 @@
       "category": "commodity",
       "unit": "USD/bushel",
       "note": null,
-      "price": 566.5,
-      "change_pct": null,
+      "price": 591.0,
+      "change_pct": 0.007673,
       "status": "fresh",
       "stale": false,
       "stale_since": null,
       "source": "yfinance",
-      "fetched_at": "2026-11-29T01:01:42.504938+00:00",
+      "fetched_at": "2026-11-29T12:56:44.246949+00:00",
       "sparkline": [
-        600.5,
         609.75,
         610.25,
         605.25,
@@ -136,6 +135,7 @@
         565.5,
         591.0,
         566.5,
+        566.5,
         566.5
       ]
     },
@@ -151,9 +151,8 @@
       "stale": false,
       "stale_since": null,
       "source": "yfinance",
-      "fetched_at": "2026-11-29T01:01:42.748375+00:00",
+      "fetched_at": "2026-11-29T12:56:44.606787+00:00",
       "sparkline": [
-        3.107,
         3.139,
         3.198,
         3.182,
@@ -182,6 +181,7 @@
         3.483,
         3.491,
         3.491,
+        3.491,
         3.491
       ]
     },
@@ -197,10 +197,9 @@
       "stale": false,
       "stale_since": null,
       "source": "frankfurter",
-      "fetched_at": "2026-11-29T01:01:43.432458+00:00",
+      "fetched_at": "2026-11-29T12:56:44.791849+00:00",
       "sparkline": [
         1.1014,
-        1.1014,
         1.0989,
         1.0989,
         1.0968,
@@ -226,6 +225,7 @@
         1.0975,
         1.0975,
         1.0975,
+        1.0957,
         1.0957,
         1.0957,
         1.0957
@@ -243,10 +243,9 @@
       "stale": false,
       "stale_since": null,
       "source": "frankfurter",
-      "fetched_at": "2026-11-29T01:01:44.003108+00:00",
+      "fetched_at": "2026-11-29T12:56:45.127123+00:00",
       "sparkline": [
         1.3198,
-        1.3198,
         1.3191,
         1.3191,
         1.3168,
@@ -272,6 +271,7 @@
         1.3104,
         1.3104,
         1.3104,
+        1.3122,
         1.3122,
         1.3122,
         1.3122
@@ -289,10 +289,9 @@
       "stale": false,
       "stale_since": null,
       "source": "frankfurter",
-      "fetched_at": "2026-11-29T01:01:44.571821+00:00",
+      "fetched_at": "2026-11-29T12:56:45.469934+00:00",
       "sparkline": [
         93.93,
-        93.93,
         93.48,
         93.48,
         93.44,
@@ -318,6 +317,7 @@
         92.45,
         92.45,
         92.45,
+        93.0,
         93.0,
         93.0,
         93.0
@@ -335,10 +335,9 @@
       "stale": false,
       "stale_since": null,
       "source": "frankfurter",
-      "fetched_at": "2026-11-29T01:01:45.150268+00:00",
+      "fetched_at": "2026-11-29T12:56:45.830860+00:00",
       "sparkline": [
         6.6665,
-        6.6665,
         6.6661,
         6.6661,
         6.6672,
@@ -364,6 +363,7 @@
         6.6602,
         6.6602,
         6.6602,
+        6.6544,
         6.6544,
         6.6544,
         6.6544
