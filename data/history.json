@@ -1,140 +1,5 @@
 [
   {
-    "timestamp": "2026-09-01T22:22:35.479849+00:00",
-    "assets": {
-      "oil": {
-        "price": 95.48,
-        "change_pct": 0.073171,
-        "status": "fresh"
-      },
-      "gold": {
-        "price": 4375.7002,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "wheat": {
-        "price": 781.0,
-        "change_pct": 0.01297,
-        "status": "fresh"
-      },
-      "natgas": {
-        "price": 2.946,
-        "change_pct": 0.008214,
-        "status": "fresh"
-      },
-      "eurusd": {
-        "price": 1.159,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "gbpusd": {
-        "price": 1.3531,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "usdinr": {
-        "price": 94.95,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "usdcny": {
-        "price": 6.7223,
-        "change_pct": 0.000387,
-        "status": "fresh"
-      }
-    }
-  },
-  {
-    "timestamp": "2026-09-02T02:56:28.677060+00:00",
-    "assets": {
-      "oil": {
-        "price": 95.55,
-        "change_pct": 0.073958,
-        "status": "fresh"
-      },
-      "gold": {
-        "price": 4357.7002,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "wheat": {
-        "price": 767.75,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "natgas": {
-        "price": 2.956,
-        "change_pct": 0.011636,
-        "status": "fresh"
-      },
-      "eurusd": {
-        "price": 1.159,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "gbpusd": {
-        "price": 1.3531,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "usdinr": {
-        "price": 94.95,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "usdcny": {
-        "price": 6.7223,
-        "change_pct": null,
-        "status": "fresh"
-      }
-    }
-  },
-  {
-    "timestamp": "2026-09-02T08:23:30.906210+00:00",
-    "assets": {
-      "oil": {
-        "price": 94.77,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "gold": {
-        "price": 4372.3999,
-        "change_pct": 0.005427,
-        "status": "fresh"
-      },
-      "wheat": {
-        "price": 766.0,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "natgas": {
-        "price": 2.945,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "eurusd": {
-        "price": 1.159,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "gbpusd": {
-        "price": 1.3531,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "usdinr": {
-        "price": 94.95,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "usdcny": {
-        "price": 6.7223,
-        "change_pct": null,
-        "status": "fresh"
-      }
-    }
-  },
-  {
     "timestamp": "2026-09-02T15:58:44.053815+00:00",
     "assets": {
       "oil": {
@@ -14735,6 +14600,51 @@
       "natgas": {
         "price": 3.391,
         "change_pct": null,
+        "status": "fresh"
+      },
+      "eurusd": {
+        "price": 1.0894,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "gbpusd": {
+        "price": 1.3048,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "usdinr": {
+        "price": 92.31,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "usdcny": {
+        "price": 6.6525,
+        "change_pct": null,
+        "status": "fresh"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-01T14:20:44.433455+00:00",
+    "assets": {
+      "oil": {
+        "price": 91.74,
+        "change_pct": 0.026634,
+        "status": "fresh"
+      },
+      "gold": {
+        "price": 3661.8999,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "wheat": {
+        "price": 594.75,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "natgas": {
+        "price": 3.523,
+        "change_pct": 0.032835,
         "status": "fresh"
       },
       "eurusd": {
