@@ -1,95 +1,5 @@
 [
   {
-    "timestamp": "2026-09-17T09:12:55.607022+00:00",
-    "assets": {
-      "oil": {
-        "price": 104.28,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "gold": {
-        "price": 4353.6001,
-        "change_pct": 0.004198,
-        "status": "fresh"
-      },
-      "wheat": {
-        "price": 728.25,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "natgas": {
-        "price": 2.901,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "eurusd": {
-        "price": 1.1537,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "gbpusd": {
-        "price": 1.3456,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "usdinr": {
-        "price": 95.96,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "usdcny": {
-        "price": 6.7071,
-        "change_pct": null,
-        "status": "fresh"
-      }
-    }
-  },
-  {
-    "timestamp": "2026-09-17T16:15:45.248543+00:00",
-    "assets": {
-      "oil": {
-        "price": 103.2,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "gold": {
-        "price": 4411.0,
-        "change_pct": 0.017438,
-        "status": "fresh"
-      },
-      "wheat": {
-        "price": 724.5,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "natgas": {
-        "price": 2.91,
-        "change_pct": 0.001721,
-        "status": "fresh"
-      },
-      "eurusd": {
-        "price": 1.1481,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "gbpusd": {
-        "price": 1.3376,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "usdinr": {
-        "price": 95.94,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "usdcny": {
-        "price": 6.7075,
-        "change_pct": 6e-05,
-        "status": "fresh"
-      }
-    }
-  },
-  {
     "timestamp": "2026-09-17T22:40:14.144914+00:00",
     "assets": {
       "oil": {
@@ -12640,6 +12550,51 @@
       "usdcny": {
         "price": 6.6986,
         "change_pct": null,
+        "status": "fresh"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-16T20:47:12.132635+00:00",
+    "assets": {
+      "oil": {
+        "price": 84.99,
+        "change_pct": 0.031557,
+        "status": "fresh"
+      },
+      "gold": {
+        "price": 3671.6001,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "wheat": {
+        "price": 546.25,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "natgas": {
+        "price": 3.916,
+        "change_pct": 0.007979,
+        "status": "fresh"
+      },
+      "eurusd": {
+        "price": 1.0704,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "gbpusd": {
+        "price": 1.276,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "usdinr": {
+        "price": 92.1,
+        "change_pct": 0.001087,
+        "status": "fresh"
+      },
+      "usdcny": {
+        "price": 6.7118,
+        "change_pct": 0.001971,
         "status": "fresh"
       }
     }
