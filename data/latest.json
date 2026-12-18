@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T03:58:18.109955+00:00",
+  "last_updated": "2026-12-18T10:25:56.550226+00:00",
   "assets": {
     "oil": {
       "key": "oil",
@@ -7,15 +7,14 @@
       "category": "commodity",
       "unit": "USD/barrel",
       "note": null,
-      "price": 87.5,
-      "change_pct": 0.012731,
+      "price": 87.16,
+      "change_pct": null,
       "status": "fresh",
       "stale": false,
       "stale_since": null,
       "source": "yfinance",
-      "fetched_at": "2026-12-18T03:58:18.876091+00:00",
+      "fetched_at": "2026-12-18T10:25:56.934530+00:00",
       "sparkline": [
-        88.31,
         91.74,
         95.48,
         90.82,
@@ -44,7 +43,8 @@
         84.99,
         86.45,
         87.03,
-        87.39
+        87.39,
+        87.5
       ]
     },
     "gold": {
@@ -53,15 +53,14 @@
       "category": "commodity",
       "unit": "USD/troy oz",
       "note": null,
-      "price": 3696.8999,
-      "change_pct": 0.000433,
+      "price": 3661.8999,
+      "change_pct": null,
       "status": "fresh",
       "stale": false,
       "stale_since": null,
       "source": "yfinance",
-      "fetched_at": "2026-12-18T03:58:19.143143+00:00",
+      "fetched_at": "2026-12-18T10:25:57.128473+00:00",
       "sparkline": [
-        3653.3999,
         3661.8999,
         3672.7,
         3773.1001,
@@ -90,7 +89,8 @@
         3671.6001,
         3699.5,
         3692.7,
-        3729.1001
+        3729.1001,
+        3696.8999
       ]
     },
     "wheat": {
@@ -99,15 +99,14 @@
       "category": "commodity",
       "unit": "USD/bushel",
       "note": null,
-      "price": 551.25,
-      "change_pct": 0.000908,
+      "price": 547.75,
+      "change_pct": null,
       "status": "fresh",
       "stale": false,
       "stale_since": null,
       "source": "yfinance",
-      "fetched_at": "2026-12-18T03:58:19.462292+00:00",
+      "fetched_at": "2026-12-18T10:25:57.307523+00:00",
       "sparkline": [
-        588.0,
         594.75,
         605.25,
         590.0,
@@ -136,6 +135,7 @@
         546.25,
         551.0,
         546.25,
+        551.25,
         551.25
       ]
     },
@@ -145,15 +145,14 @@
       "category": "commodity",
       "unit": "USD/MMBtu",
       "note": null,
-      "price": 3.607,
+      "price": 3.578,
       "change_pct": null,
       "status": "fresh",
       "stale": false,
       "stale_since": null,
       "source": "yfinance",
-      "fetched_at": "2026-12-18T03:58:19.723190+00:00",
+      "fetched_at": "2026-12-18T10:25:57.501529+00:00",
       "sparkline": [
-        3.391,
         3.523,
         3.514,
         3.597,
@@ -182,7 +181,8 @@
         3.916,
         3.929,
         3.65,
-        3.634
+        3.634,
+        3.607
       ]
     },
     "eurusd": {
@@ -197,9 +197,8 @@
       "stale": false,
       "stale_since": null,
       "source": "frankfurter",
-      "fetched_at": "2026-12-18T03:58:20.109192+00:00",
+      "fetched_at": "2026-12-18T10:25:57.753402+00:00",
       "sparkline": [
-        1.0894,
         1.0894,
         1.0907,
         1.0827,
@@ -228,6 +227,7 @@
         1.0704,
         1.0704,
         1.0704,
+        1.0711,
         1.0711
       ]
     },
@@ -243,9 +243,8 @@
       "stale": false,
       "stale_since": null,
       "source": "frankfurter",
-      "fetched_at": "2026-12-18T03:58:20.409965+00:00",
+      "fetched_at": "2026-12-18T10:25:57.904943+00:00",
       "sparkline": [
-        1.3048,
         1.3048,
         1.3056,
         1.2982,
@@ -274,6 +273,7 @@
         1.276,
         1.276,
         1.276,
+        1.2774,
         1.2774
       ]
     },
@@ -289,9 +289,8 @@
       "stale": false,
       "stale_since": null,
       "source": "frankfurter",
-      "fetched_at": "2026-12-18T03:58:20.730262+00:00",
+      "fetched_at": "2026-12-18T10:25:58.051044+00:00",
       "sparkline": [
-        92.31,
         92.31,
         92.5,
         92.97,
@@ -320,6 +319,7 @@
         92.1,
         92.1,
         92.1,
+        92.3,
         92.3
       ]
     },
@@ -335,9 +335,8 @@
       "stale": false,
       "stale_since": null,
       "source": "frankfurter",
-      "fetched_at": "2026-12-18T03:58:21.020306+00:00",
+      "fetched_at": "2026-12-18T10:25:58.191410+00:00",
       "sparkline": [
-        6.6525,
         6.6525,
         6.6646,
         6.6587,
@@ -366,6 +365,7 @@
         6.7118,
         6.7118,
         6.7118,
+        6.7051,
         6.7051
       ]
     }
