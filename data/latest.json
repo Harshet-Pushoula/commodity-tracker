@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T20:17:15.249579+00:00",
+  "last_updated": "2026-12-18T03:58:18.109955+00:00",
   "assets": {
     "oil": {
       "key": "oil",
@@ -7,15 +7,14 @@
       "category": "commodity",
       "unit": "USD/barrel",
       "note": null,
-      "price": 87.39,
-      "change_pct": 0.011458,
+      "price": 87.5,
+      "change_pct": 0.012731,
       "status": "fresh",
       "stale": false,
       "stale_since": null,
       "source": "yfinance",
-      "fetched_at": "2026-12-17T20:17:15.891377+00:00",
+      "fetched_at": "2026-12-18T03:58:18.876091+00:00",
       "sparkline": [
-        91.93,
         88.31,
         91.74,
         95.48,
@@ -44,7 +43,8 @@
         82.3,
         84.99,
         86.45,
-        87.03
+        87.03,
+        87.39
       ]
     },
     "gold": {
@@ -53,15 +53,14 @@
       "category": "commodity",
       "unit": "USD/troy oz",
       "note": null,
-      "price": 3729.1001,
-      "change_pct": 0.009147,
+      "price": 3696.8999,
+      "change_pct": 0.000433,
       "status": "fresh",
       "stale": false,
       "stale_since": null,
       "source": "yfinance",
-      "fetched_at": "2026-12-17T20:17:16.223663+00:00",
+      "fetched_at": "2026-12-18T03:58:19.143143+00:00",
       "sparkline": [
-        3690.8,
         3653.3999,
         3661.8999,
         3672.7,
@@ -90,7 +89,8 @@
         3684.8999,
         3671.6001,
         3699.5,
-        3692.7
+        3692.7,
+        3729.1001
       ]
     },
     "wheat": {
@@ -105,9 +105,8 @@
       "stale": false,
       "stale_since": null,
       "source": "yfinance",
-      "fetched_at": "2026-12-17T20:17:16.582426+00:00",
+      "fetched_at": "2026-12-18T03:58:19.462292+00:00",
       "sparkline": [
-        598.0,
         588.0,
         594.75,
         605.25,
@@ -136,7 +135,8 @@
         557.0,
         546.25,
         551.0,
-        546.25
+        546.25,
+        551.25
       ]
     },
     "natgas": {
@@ -145,15 +145,14 @@
       "category": "commodity",
       "unit": "USD/MMBtu",
       "note": null,
-      "price": 3.634,
+      "price": 3.607,
       "change_pct": null,
       "status": "fresh",
       "stale": false,
       "stale_since": null,
       "source": "yfinance",
-      "fetched_at": "2026-12-17T20:17:16.825475+00:00",
+      "fetched_at": "2026-12-18T03:58:19.723190+00:00",
       "sparkline": [
-        3.432,
         3.391,
         3.523,
         3.514,
@@ -182,7 +181,8 @@
         3.937,
         3.916,
         3.929,
-        3.65
+        3.65,
+        3.634
       ]
     },
     "eurusd": {
@@ -192,14 +192,13 @@
       "unit": "USD per EUR",
       "note": "ECB daily rate",
       "price": 1.0711,
-      "change_pct": 0.000654,
+      "change_pct": null,
       "status": "fresh",
       "stale": false,
       "stale_since": null,
       "source": "frankfurter",
-      "fetched_at": "2026-12-17T20:17:17.102012+00:00",
+      "fetched_at": "2026-12-18T03:58:20.109192+00:00",
       "sparkline": [
-        1.0957,
         1.0894,
         1.0894,
         1.0907,
@@ -228,7 +227,8 @@
         1.0733,
         1.0704,
         1.0704,
-        1.0704
+        1.0704,
+        1.0711
       ]
     },
     "gbpusd": {
@@ -238,14 +238,13 @@
       "unit": "USD per GBP",
       "note": "ECB daily rate",
       "price": 1.2774,
-      "change_pct": 0.001097,
+      "change_pct": null,
       "status": "fresh",
       "stale": false,
       "stale_since": null,
       "source": "frankfurter",
-      "fetched_at": "2026-12-17T20:17:18.486755+00:00",
+      "fetched_at": "2026-12-18T03:58:20.409965+00:00",
       "sparkline": [
-        1.3122,
         1.3048,
         1.3048,
         1.3056,
@@ -274,7 +273,8 @@
         1.2825,
         1.276,
         1.276,
-        1.276
+        1.276,
+        1.2774
       ]
     },
     "usdinr": {
@@ -284,14 +284,13 @@
       "unit": "INR per USD",
       "note": "ECB daily rate",
       "price": 92.3,
-      "change_pct": 0.002172,
+      "change_pct": null,
       "status": "fresh",
       "stale": false,
       "stale_since": null,
       "source": "frankfurter",
-      "fetched_at": "2026-12-17T20:17:19.211002+00:00",
+      "fetched_at": "2026-12-18T03:58:20.730262+00:00",
       "sparkline": [
-        93.0,
         92.31,
         92.31,
         92.5,
@@ -320,7 +319,8 @@
         92.0,
         92.1,
         92.1,
-        92.1
+        92.1,
+        92.3
       ]
     },
     "usdcny": {
@@ -335,9 +335,8 @@
       "stale": false,
       "stale_since": null,
       "source": "frankfurter",
-      "fetched_at": "2026-12-17T20:17:20.022458+00:00",
+      "fetched_at": "2026-12-18T03:58:21.020306+00:00",
       "sparkline": [
-        6.6544,
         6.6525,
         6.6525,
         6.6646,
@@ -366,7 +365,8 @@
         6.6986,
         6.7118,
         6.7118,
-        6.7118
+        6.7118,
+        6.7051
       ]
     }
   }
