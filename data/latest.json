@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T03:54:24.842190+00:00",
+  "last_updated": "2026-12-19T09:52:03.155945+00:00",
   "assets": {
     "oil": {
       "key": "oil",
@@ -7,15 +7,14 @@
       "category": "commodity",
       "unit": "USD/barrel",
       "note": null,
-      "price": 88.23,
-      "change_pct": 0.008919,
+      "price": 90.02,
+      "change_pct": 0.029388,
       "status": "fresh",
       "stale": false,
       "stale_since": null,
       "source": "yfinance",
-      "fetched_at": "2026-12-19T03:54:25.161586+00:00",
+      "fetched_at": "2026-12-19T09:52:03.517863+00:00",
       "sparkline": [
-        91.1,
         91.45,
         91.63,
         91.63,
@@ -44,6 +43,7 @@
         87.5,
         87.16,
         87.86,
+        88.23,
         88.23
       ]
     },
@@ -53,15 +53,14 @@
       "category": "commodity",
       "unit": "USD/troy oz",
       "note": null,
-      "price": 3675.1001,
+      "price": 3677.8999,
       "change_pct": null,
       "status": "fresh",
       "stale": false,
       "stale_since": null,
       "source": "yfinance",
-      "fetched_at": "2026-12-19T03:54:25.321277+00:00",
+      "fetched_at": "2026-12-19T09:52:03.694613+00:00",
       "sparkline": [
-        3662.8,
         3812.0,
         3783.3,
         3783.3,
@@ -90,6 +89,7 @@
         3696.8999,
         3661.8999,
         3666.3999,
+        3675.1001,
         3675.1001
       ]
     },
@@ -99,15 +99,14 @@
       "category": "commodity",
       "unit": "USD/bushel",
       "note": null,
-      "price": 551.75,
-      "change_pct": 0.002271,
+      "price": 550.5,
+      "change_pct": null,
       "status": "fresh",
       "stale": false,
       "stale_since": null,
       "source": "yfinance",
-      "fetched_at": "2026-12-19T03:54:25.483521+00:00",
+      "fetched_at": "2026-12-19T09:52:03.925531+00:00",
       "sparkline": [
-        586.5,
         583.0,
         557.5,
         557.5,
@@ -136,6 +135,7 @@
         551.25,
         547.75,
         549.25,
+        551.75,
         551.75
       ]
     },
@@ -151,9 +151,8 @@
       "stale": false,
       "stale_since": null,
       "source": "yfinance",
-      "fetched_at": "2026-12-19T03:54:25.642738+00:00",
+      "fetched_at": "2026-12-19T09:52:04.090235+00:00",
       "sparkline": [
-        3.66,
         3.565,
         3.584,
         3.584,
@@ -182,6 +181,7 @@
         3.607,
         3.578,
         3.58,
+        3.571,
         3.571
       ]
     },
@@ -197,9 +197,8 @@
       "stale": false,
       "stale_since": null,
       "source": "frankfurter",
-      "fetched_at": "2026-12-19T03:54:25.964265+00:00",
+      "fetched_at": "2026-12-19T09:52:04.282388+00:00",
       "sparkline": [
-        1.0827,
         1.0801,
         1.0801,
         1.0801,
@@ -228,6 +227,7 @@
         1.0711,
         1.0711,
         1.0711,
+        1.0704,
         1.0704
       ]
     },
@@ -243,9 +243,8 @@
       "stale": false,
       "stale_since": null,
       "source": "frankfurter",
-      "fetched_at": "2026-12-19T03:54:26.061437+00:00",
+      "fetched_at": "2026-12-19T09:52:04.381869+00:00",
       "sparkline": [
-        1.2982,
         1.2949,
         1.2949,
         1.2949,
@@ -274,6 +273,7 @@
         1.2774,
         1.2774,
         1.2774,
+        1.2796,
         1.2796
       ]
     },
@@ -289,9 +289,8 @@
       "stale": false,
       "stale_since": null,
       "source": "frankfurter",
-      "fetched_at": "2026-12-19T03:54:26.153793+00:00",
+      "fetched_at": "2026-12-19T09:52:04.496221+00:00",
       "sparkline": [
-        92.97,
         92.98,
         92.98,
         92.98,
@@ -320,6 +319,7 @@
         92.3,
         92.3,
         92.3,
+        92.31,
         92.31
       ]
     },
@@ -335,9 +335,8 @@
       "stale": false,
       "stale_since": null,
       "source": "frankfurter",
-      "fetched_at": "2026-12-19T03:54:26.244346+00:00",
+      "fetched_at": "2026-12-19T09:52:04.590944+00:00",
       "sparkline": [
-        6.6587,
         6.6706,
         6.6706,
         6.6706,
@@ -366,6 +365,7 @@
         6.7051,
         6.7051,
         6.7051,
+        6.7038,
         6.7038
       ]
     }
