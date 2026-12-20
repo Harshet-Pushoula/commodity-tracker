@@ -1,50 +1,5 @@
 [
   {
-    "timestamp": "2026-09-21T09:36:18.824039+00:00",
-    "assets": {
-      "oil": {
-        "price": 97.8,
-        "change_pct": 0.003592,
-        "status": "fresh"
-      },
-      "gold": {
-        "price": 4386.8999,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "wheat": {
-        "price": 724.0,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "natgas": {
-        "price": 2.876,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "eurusd": {
-        "price": 1.146,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "gbpusd": {
-        "price": 1.3344,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "usdinr": {
-        "price": 95.88,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "usdcny": {
-        "price": 6.6976,
-        "change_pct": null,
-        "status": "fresh"
-      }
-    }
-  },
-  {
     "timestamp": "2026-09-21T17:53:03.824698+00:00",
     "assets": {
       "oil": {
@@ -12335,6 +12290,51 @@
       "oil": {
         "price": 90.02,
         "change_pct": 0.029388,
+        "status": "fresh"
+      },
+      "gold": {
+        "price": 3677.8999,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "wheat": {
+        "price": 550.5,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "natgas": {
+        "price": 3.571,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "eurusd": {
+        "price": 1.0704,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "gbpusd": {
+        "price": 1.2796,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "usdinr": {
+        "price": 92.31,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "usdcny": {
+        "price": 6.7038,
+        "change_pct": null,
+        "status": "fresh"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-20T09:55:17.211307+00:00",
+    "assets": {
+      "oil": {
+        "price": 87.8,
+        "change_pct": 0.004002,
         "status": "fresh"
       },
       "gold": {
