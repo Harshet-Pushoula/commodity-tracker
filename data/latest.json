@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T21:14:15.991003+00:00",
+  "last_updated": "2026-12-23T04:50:22.726664+00:00",
   "assets": {
     "oil": {
       "key": "oil",
@@ -7,15 +7,14 @@
       "category": "commodity",
       "unit": "USD/barrel",
       "note": null,
-      "price": 91.43,
-      "change_pct": 0.034276,
+      "price": 90.64,
+      "change_pct": 0.025339,
       "status": "fresh",
       "stale": false,
       "stale_since": null,
       "source": "yfinance",
-      "fetched_at": "2026-12-22T21:14:16.589872+00:00",
+      "fetched_at": "2026-12-23T04:50:23.047900+00:00",
       "sparkline": [
-        90.25,
         84.17,
         84.77,
         84.77,
@@ -44,7 +43,8 @@
         88.07,
         88.74,
         88.22,
-        91.05
+        91.05,
+        91.43
       ]
     },
     "gold": {
@@ -53,15 +53,14 @@
       "category": "commodity",
       "unit": "USD/troy oz",
       "note": null,
-      "price": 3615.5,
-      "change_pct": 0.000692,
+      "price": 3601.7,
+      "change_pct": null,
       "status": "fresh",
       "stale": false,
       "stale_since": null,
       "source": "yfinance",
-      "fetched_at": "2026-12-22T21:14:16.893535+00:00",
+      "fetched_at": "2026-12-23T04:50:23.233669+00:00",
       "sparkline": [
-        3728.6001,
         3752.6001,
         3743.7,
         3743.7,
@@ -90,7 +89,8 @@
         3665.2,
         3632.5,
         3621.0,
-        3629.2
+        3629.2,
+        3615.5
       ]
     },
     "wheat": {
@@ -99,15 +99,14 @@
       "category": "commodity",
       "unit": "USD/bushel",
       "note": null,
-      "price": 548.75,
+      "price": 548.0,
       "change_pct": null,
       "status": "fresh",
       "stale": false,
       "stale_since": null,
       "source": "yfinance",
-      "fetched_at": "2026-12-22T21:14:17.220754+00:00",
+      "fetched_at": "2026-12-23T04:50:23.396486+00:00",
       "sparkline": [
-        566.5,
         565.25,
         534.75,
         534.75,
@@ -136,7 +135,8 @@
         557.25,
         557.25,
         557.5,
-        551.25
+        551.25,
+        548.75
       ]
     },
     "natgas": {
@@ -145,15 +145,14 @@
       "category": "commodity",
       "unit": "USD/MMBtu",
       "note": null,
-      "price": 3.565,
-      "change_pct": 0.018863,
+      "price": 3.53,
+      "change_pct": 0.00886,
       "status": "fresh",
       "stale": false,
       "stale_since": null,
       "source": "yfinance",
-      "fetched_at": "2026-12-22T21:14:17.470098+00:00",
+      "fetched_at": "2026-12-23T04:50:23.562949+00:00",
       "sparkline": [
-        3.987,
         4.041,
         3.971,
         3.971,
@@ -182,7 +181,8 @@
         3.532,
         3.487,
         3.52,
-        3.589
+        3.589,
+        3.565
       ]
     },
     "eurusd": {
@@ -197,9 +197,8 @@
       "stale": false,
       "stale_since": null,
       "source": "frankfurter",
-      "fetched_at": "2026-12-22T21:14:17.882869+00:00",
+      "fetched_at": "2026-12-23T04:50:23.829347+00:00",
       "sparkline": [
-        1.0855,
         1.0855,
         1.082,
         1.082,
@@ -228,6 +227,7 @@
         1.0704,
         1.0707,
         1.0707,
+        1.069,
         1.069
       ]
     },
@@ -243,9 +243,8 @@
       "stale": false,
       "stale_since": null,
       "source": "frankfurter",
-      "fetched_at": "2026-12-22T21:14:18.109761+00:00",
+      "fetched_at": "2026-12-23T04:50:23.975137+00:00",
       "sparkline": [
-        1.3013,
         1.3013,
         1.2957,
         1.2957,
@@ -274,6 +273,7 @@
         1.2796,
         1.2786,
         1.2786,
+        1.2786,
         1.2786
       ]
     },
@@ -284,14 +284,13 @@
       "unit": "INR per USD",
       "note": "ECB daily rate",
       "price": 92.8,
-      "change_pct": 0.004546,
+      "change_pct": null,
       "status": "fresh",
       "stale": false,
       "stale_since": null,
       "source": "frankfurter",
-      "fetched_at": "2026-12-22T21:14:18.321241+00:00",
+      "fetched_at": "2026-12-23T04:50:24.081868+00:00",
       "sparkline": [
-        92.78,
         92.78,
         92.42,
         92.42,
@@ -320,6 +319,7 @@
         92.31,
         92.38,
         92.38,
+        92.8,
         92.8
       ]
     },
@@ -330,14 +330,13 @@
       "unit": "CNY per USD",
       "note": "ECB daily rate",
       "price": 6.7065,
-      "change_pct": 0.000343,
+      "change_pct": null,
       "status": "fresh",
       "stale": false,
       "stale_since": null,
       "source": "frankfurter",
-      "fetched_at": "2026-12-22T21:14:18.525235+00:00",
+      "fetched_at": "2026-12-23T04:50:24.212950+00:00",
       "sparkline": [
-        6.6722,
         6.6722,
         6.6806,
         6.6806,
@@ -366,6 +365,7 @@
         6.7038,
         6.7042,
         6.7042,
+        6.7065,
         6.7065
       ]
     }
