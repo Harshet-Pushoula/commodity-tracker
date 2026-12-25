@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T21:01:08.062036+00:00",
+  "last_updated": "2026-12-25T04:41:49.731399+00:00",
   "assets": {
     "oil": {
       "key": "oil",
@@ -13,9 +13,8 @@
       "stale": false,
       "stale_since": null,
       "source": "yfinance",
-      "fetched_at": "2026-12-24T21:01:08.363717+00:00",
+      "fetched_at": "2026-12-25T04:41:50.342052+00:00",
       "sparkline": [
-        85.01,
         81.92,
         82.3,
         84.99,
@@ -44,7 +43,8 @@
         87.95,
         88.52,
         87.8,
-        87.81
+        87.81,
+        88.22
       ]
     },
     "gold": {
@@ -59,9 +59,8 @@
       "stale": false,
       "stale_since": null,
       "source": "yfinance",
-      "fetched_at": "2026-12-24T21:01:08.491131+00:00",
+      "fetched_at": "2026-12-25T04:41:50.582790+00:00",
       "sparkline": [
-        3685.1001,
         3745.8,
         3684.8999,
         3671.6001,
@@ -90,7 +89,8 @@
         3585.5,
         3635.3,
         3652.7,
-        3663.1001
+        3663.1001,
+        3646.7
       ]
     },
     "wheat": {
@@ -105,9 +105,8 @@
       "stale": false,
       "stale_since": null,
       "source": "yfinance",
-      "fetched_at": "2026-12-24T21:01:08.626015+00:00",
+      "fetched_at": "2026-12-25T04:41:50.831782+00:00",
       "sparkline": [
-        557.0,
         558.25,
         557.0,
         546.25,
@@ -136,7 +135,8 @@
         547.75,
         553.5,
         554.0,
-        552.75
+        552.75,
+        550.25
       ]
     },
     "natgas": {
@@ -151,9 +151,8 @@
       "stale": false,
       "stale_since": null,
       "source": "yfinance",
-      "fetched_at": "2026-12-24T21:01:08.756102+00:00",
+      "fetched_at": "2026-12-25T04:41:51.086153+00:00",
       "sparkline": [
-        3.91,
         3.824,
         3.937,
         3.916,
@@ -182,7 +181,8 @@
         3.191,
         3.187,
         3.154,
-        3.072
+        3.072,
+        3.125
       ]
     },
     "eurusd": {
@@ -192,14 +192,13 @@
       "unit": "USD per EUR",
       "note": "ECB daily rate",
       "price": 1.0695,
-      "change_pct": 0.001592,
+      "change_pct": null,
       "status": "fresh",
       "stale": false,
       "stale_since": null,
       "source": "frankfurter",
-      "fetched_at": "2026-12-24T21:01:08.895830+00:00",
+      "fetched_at": "2026-12-25T04:41:51.484668+00:00",
       "sparkline": [
-        1.0754,
         1.0733,
         1.0733,
         1.0704,
@@ -228,7 +227,8 @@
         1.0678,
         1.0678,
         1.0678,
-        1.0678
+        1.0678,
+        1.0695
       ]
     },
     "gbpusd": {
@@ -238,14 +238,13 @@
       "unit": "USD per GBP",
       "note": "ECB daily rate",
       "price": 1.2775,
-      "change_pct": 0.001019,
+      "change_pct": null,
       "status": "fresh",
       "stale": false,
       "stale_since": null,
       "source": "frankfurter",
-      "fetched_at": "2026-12-24T21:01:09.023964+00:00",
+      "fetched_at": "2026-12-25T04:41:51.705828+00:00",
       "sparkline": [
-        1.2873,
         1.2825,
         1.2825,
         1.276,
@@ -274,7 +273,8 @@
         1.2762,
         1.2762,
         1.2762,
-        1.2762
+        1.2762,
+        1.2775
       ]
     },
     "usdinr": {
@@ -284,14 +284,13 @@
       "unit": "INR per USD",
       "note": "ECB daily rate",
       "price": 92.89,
-      "change_pct": 0.000431,
+      "change_pct": null,
       "status": "fresh",
       "stale": false,
       "stale_since": null,
       "source": "frankfurter",
-      "fetched_at": "2026-12-24T21:01:09.330432+00:00",
+      "fetched_at": "2026-12-25T04:41:51.906214+00:00",
       "sparkline": [
-        92.19,
         92.0,
         92.0,
         92.1,
@@ -320,7 +319,8 @@
         92.85,
         92.85,
         92.85,
-        92.85
+        92.85,
+        92.89
       ]
     },
     "usdcny": {
@@ -335,9 +335,8 @@
       "stale": false,
       "stale_since": null,
       "source": "frankfurter",
-      "fetched_at": "2026-12-24T21:01:09.645698+00:00",
+      "fetched_at": "2026-12-25T04:41:52.100710+00:00",
       "sparkline": [
-        6.692,
         6.6986,
         6.6986,
         6.7118,
@@ -366,7 +365,8 @@
         6.703,
         6.703,
         6.703,
-        6.703
+        6.703,
+        6.6791
       ]
     }
   }
