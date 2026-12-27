@@ -1,50 +1,5 @@
 [
   {
-    "timestamp": "2026-09-28T03:43:47.940958+00:00",
-    "assets": {
-      "oil": {
-        "price": 98.56,
-        "change_pct": 0.011494,
-        "status": "fresh"
-      },
-      "gold": {
-        "price": 4227.6001,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "wheat": {
-        "price": 698.25,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "natgas": {
-        "price": 3.113,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "eurusd": {
-        "price": 1.1403,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "gbpusd": {
-        "price": 1.3252,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "usdinr": {
-        "price": 95.82,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "usdcny": {
-        "price": 6.7132,
-        "change_pct": null,
-        "status": "fresh"
-      }
-    }
-  },
-  {
     "timestamp": "2026-09-28T10:34:45.615652+00:00",
     "assets": {
       "oil": {
@@ -12061,6 +12016,51 @@
   },
   {
     "timestamp": "2026-12-26T23:24:08.663308+00:00",
+    "assets": {
+      "oil": {
+        "price": 90.8,
+        "change_pct": 0.034286,
+        "status": "fresh"
+      },
+      "gold": {
+        "price": 3646.7,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "wheat": {
+        "price": 550.25,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "natgas": {
+        "price": 3.444,
+        "change_pct": 0.091947,
+        "status": "fresh"
+      },
+      "eurusd": {
+        "price": 1.0695,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "gbpusd": {
+        "price": 1.2775,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "usdinr": {
+        "price": 92.89,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "usdcny": {
+        "price": 6.6791,
+        "change_pct": null,
+        "status": "fresh"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-27T04:23:37.138454+00:00",
     "assets": {
       "oil": {
         "price": 90.8,
