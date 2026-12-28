@@ -1,50 +1,5 @@
 [
   {
-    "timestamp": "2026-09-29T00:11:12.564801+00:00",
-    "assets": {
-      "oil": {
-        "price": 98.69,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "gold": {
-        "price": 4158.5,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "wheat": {
-        "price": 687.25,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "natgas": {
-        "price": 3.14,
-        "change_pct": 0.008997,
-        "status": "fresh"
-      },
-      "eurusd": {
-        "price": 1.1378,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "gbpusd": {
-        "price": 1.3263,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "usdinr": {
-        "price": 95.98,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "usdcny": {
-        "price": 6.7105,
-        "change_pct": null,
-        "status": "fresh"
-      }
-    }
-  },
-  {
     "timestamp": "2026-09-29T10:24:28.238347+00:00",
     "assets": {
       "oil": {
@@ -12079,6 +12034,51 @@
       },
       "natgas": {
         "price": 3.126,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "eurusd": {
+        "price": 1.0695,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "gbpusd": {
+        "price": 1.2775,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "usdinr": {
+        "price": 92.89,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "usdcny": {
+        "price": 6.6791,
+        "change_pct": null,
+        "status": "fresh"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-28T04:51:19.323831+00:00",
+    "assets": {
+      "oil": {
+        "price": 88.16,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "gold": {
+        "price": 3623.6001,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "wheat": {
+        "price": 539.5,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "natgas": {
+        "price": 2.959,
         "change_pct": null,
         "status": "fresh"
       },
