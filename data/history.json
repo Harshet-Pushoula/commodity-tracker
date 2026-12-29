@@ -1,50 +1,5 @@
 [
   {
-    "timestamp": "2026-09-29T23:26:34.544466+00:00",
-    "assets": {
-      "oil": {
-        "price": 96.0,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "gold": {
-        "price": 4214.7002,
-        "change_pct": 0.012152,
-        "status": "fresh"
-      },
-      "wheat": {
-        "price": 693.25,
-        "change_pct": 0.006899,
-        "status": "fresh"
-      },
-      "natgas": {
-        "price": 3.024,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "eurusd": {
-        "price": 1.1355,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "gbpusd": {
-        "price": 1.3247,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "usdinr": {
-        "price": 95.98,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "usdcny": {
-        "price": 6.7034,
-        "change_pct": null,
-        "status": "fresh"
-      }
-    }
-  },
-  {
     "timestamp": "2026-09-30T04:02:26.366785+00:00",
     "assets": {
       "oil": {
@@ -12055,6 +12010,51 @@
       "usdcny": {
         "price": 6.6831,
         "change_pct": 0.000599,
+        "status": "fresh"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-29T02:45:21.261037+00:00",
+    "assets": {
+      "oil": {
+        "price": 88.89,
+        "change_pct": 0.007709,
+        "status": "fresh"
+      },
+      "gold": {
+        "price": 3620.1001,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "wheat": {
+        "price": 540.0,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "natgas": {
+        "price": 2.751,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "eurusd": {
+        "price": 1.0677,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "gbpusd": {
+        "price": 1.2781,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "usdinr": {
+        "price": 93.5,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "usdcny": {
+        "price": 6.6831,
+        "change_pct": null,
         "status": "fresh"
       }
     }
