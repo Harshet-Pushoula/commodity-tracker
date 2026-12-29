@@ -1,50 +1,5 @@
 [
   {
-    "timestamp": "2026-09-30T14:37:01.981503+00:00",
-    "assets": {
-      "oil": {
-        "price": 98.75,
-        "change_pct": 0.02268,
-        "status": "fresh"
-      },
-      "gold": {
-        "price": 4204.1001,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "wheat": {
-        "price": 689.75,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "natgas": {
-        "price": 2.997,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "eurusd": {
-        "price": 1.1355,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "gbpusd": {
-        "price": 1.3286,
-        "change_pct": 0.002944,
-        "status": "fresh"
-      },
-      "usdinr": {
-        "price": 95.83,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "usdcny": {
-        "price": 6.7045,
-        "change_pct": 0.000164,
-        "status": "fresh"
-      }
-    }
-  },
-  {
     "timestamp": "2026-09-30T20:32:20.925528+00:00",
     "assets": {
       "oil": {
@@ -12054,6 +12009,51 @@
       },
       "usdcny": {
         "price": 6.6831,
+        "change_pct": null,
+        "status": "fresh"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-29T19:51:11.666829+00:00",
+    "assets": {
+      "oil": {
+        "price": 87.11,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "gold": {
+        "price": 3552.3,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "wheat": {
+        "price": 548.25,
+        "change_pct": 0.014339,
+        "status": "fresh"
+      },
+      "natgas": {
+        "price": 2.761,
+        "change_pct": 0.006929,
+        "status": "fresh"
+      },
+      "eurusd": {
+        "price": 1.0662,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "gbpusd": {
+        "price": 1.2782,
+        "change_pct": 7.8e-05,
+        "status": "fresh"
+      },
+      "usdinr": {
+        "price": 93.58,
+        "change_pct": 0.000856,
+        "status": "fresh"
+      },
+      "usdcny": {
+        "price": 6.6726,
         "change_pct": null,
         "status": "fresh"
       }
