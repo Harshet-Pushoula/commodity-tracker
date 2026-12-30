@@ -1,50 +1,5 @@
 [
   {
-    "timestamp": "2026-10-01T04:14:12.184652+00:00",
-    "assets": {
-      "oil": {
-        "price": 96.89,
-        "change_pct": 0.003418,
-        "status": "fresh"
-      },
-      "gold": {
-        "price": 4205.2002,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "wheat": {
-        "price": 671.75,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "natgas": {
-        "price": 2.977,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "eurusd": {
-        "price": 1.1355,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "gbpusd": {
-        "price": 1.3286,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "usdinr": {
-        "price": 95.83,
-        "change_pct": null,
-        "status": "fresh"
-      },
-      "usdcny": {
-        "price": 6.7045,
-        "change_pct": null,
-        "status": "fresh"
-      }
-    }
-  },
-  {
     "timestamp": "2026-10-01T15:05:53.742226+00:00",
     "assets": {
       "oil": {
@@ -12035,6 +11990,51 @@
       "natgas": {
         "price": 2.788,
         "change_pct": 0.016776,
+        "status": "fresh"
+      },
+      "eurusd": {
+        "price": 1.0662,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "gbpusd": {
+        "price": 1.2782,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "usdinr": {
+        "price": 93.58,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "usdcny": {
+        "price": 6.6726,
+        "change_pct": null,
+        "status": "fresh"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-12-30T11:33:33.047238+00:00",
+    "assets": {
+      "oil": {
+        "price": 85.19,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "gold": {
+        "price": 3555.6001,
+        "change_pct": null,
+        "status": "fresh"
+      },
+      "wheat": {
+        "price": 549.75,
+        "change_pct": 0.003193,
+        "status": "fresh"
+      },
+      "natgas": {
+        "price": 2.747,
+        "change_pct": null,
         "status": "fresh"
       },
       "eurusd": {
